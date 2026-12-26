@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "workspace": {
+      "serverUrl": "https://pospo.ai/api/mcp"
+    }
+  }
+}

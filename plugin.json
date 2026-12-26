@@ -1,0 +1,10 @@
+{
+  "name": "pospo",
+  "version": "1.0.0",
+  "description": "Check social channel access and prepare text drafts in a connected Pospo workspace.",
+  "suggestedPrompts": [
+    "Show which channels can save text drafts in my Pospo workspace. Do not make changes.",
+    "Help me prepare a text draft for one channel. Show the text before saving."
+  ],
+  "logo": "logo.png"
+}
