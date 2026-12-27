@@ -1,10 +1,16 @@
 {
   "name": "pospo",
-  "version": "1.0.0",
-  "description": "Check social channel access and prepare text drafts in a connected Pospo workspace.",
+  "displayName": "Pospo",
+  "author": {
+    "name": "Pospo",
+    "url": "https://pospo.ai"
+  },
+  "version": "1.0.1",
+  "description": "Check channel capabilities, read analytics summaries and brand guidelines, and schedule text and media drafts together. Preview and confirm changes first.",
   "suggestedPrompts": [
-    "Show which channels can save text drafts in my Pospo workspace. Do not make changes.",
-    "Help me prepare a text draft for one channel. Show the text before saving."
+    "Show what each connected channel supports in my Pospo workspace. Make no changes.",
+    "Summarize last week’s analytics and show me our brand guidelines. Use read-only access.",
+    "Prepare a draft with my media and suggest a posting time. Show me both and wait for my approval before making changes."
   ],
   "logo": "logo.png"
 }
