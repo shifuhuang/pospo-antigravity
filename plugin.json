@@ -5,12 +5,13 @@
     "name": "Pospo",
     "url": "https://pospo.ai"
   },
-  "version": "1.0.1",
-  "description": "Check channel capabilities, read analytics summaries and brand guidelines, and schedule text and media drafts together. Preview and confirm changes first.",
+  "version": "1.1.0",
+  "description": "Check channel support, review weekly analytics and top posts, draft in your brand voice, schedule campaigns, and inspect reviews and delivery queues. Preview and confirm each change.",
   "suggestedPrompts": [
-    "Show what each connected channel supports in my Pospo workspace. Make no changes.",
-    "Summarize last week’s analytics and show me our brand guidelines. Use read-only access.",
-    "Prepare a draft with my media and suggest a posting time. Show me both and wait for my approval before making changes."
+    "Check which Pospo channels support text, images and video. Use read-only access.",
+    "Compare the last seven complete UTC days with the previous week, highlight top posts and suggest three ideas. Make no changes.",
+    "Prepare an image post and suggest a posting time. Show the full preview and wait for separate confirmation before saving or scheduling.",
+    "Show pending reviews and failed or uncertain deliveries by channel. Do not approve, retry or change anything."
   ],
   "logo": "logo.png"
 }
